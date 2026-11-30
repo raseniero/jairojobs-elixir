@@ -3,7 +3,7 @@
 **Status:** Accepted
 **Date:** 2026-11-27
 **Supersedes:** ADR-0003, in part (its choice of database host; the rest stands)
-**Superseded by:** —
+**Superseded by:** ADR-0008, in part (backups are kept for one day, not ten)
 
 ## Context
 

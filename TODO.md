@@ -24,6 +24,8 @@ starts with a spec (`docs/README.md`).
   `fly secrets set RESEND_API_KEY=... -a jairojobs`, and delete the old one.
 - **Mail to `@jairojobs.com` goes to Resend's incoming-mail service** (MX on `@`, region
   Tokyo), not to an ordinary inbox. Make sure replies to `hello@` reach someone who reads them.
+- **Decide how the database is backed up before it holds data that cannot be lost.** Fly keeps
+  one day of backups on our plan (ADR-0008).
 - **The site is live before specs 006 and 007** (owner's decision, 2026-11-27, while still in
   development). Its listings cannot be applied to yet; decide when to announce it.
 
