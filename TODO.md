@@ -17,10 +17,13 @@ starts with a spec (`docs/README.md`).
 
 ## Before launch (the site is deployed at https://jairojobs.com since 2026-11-27)
 
-- **Email on jairojobs.com is not set up yet.** Sign-in links depend on it. Verify the domain
-  in Resend (DKIM and SPF records at GoDaddy), add `_dmarc` (`v=DMARC1; p=none;`), and create
-  a real `hello@jairojobs.com` mailbox (ADR-0005). Then sign up with a real address and see
-  the email arrive in the inbox.
+- **Replace the Resend API key.** Email on jairojobs.com works (2026-11-28: domain verified in
+  Resend with DKIM, `send` and `_dmarc` records at GoDaddy; a sign-in link reached
+  `admin@jairojobs.com`, which is now an admin). But the key in `RESEND_API_KEY` appeared in a
+  chat transcript. Create a new sending-only key for jairojobs.com, set it with
+  `fly secrets set RESEND_API_KEY=... -a jairojobs`, and delete the old one.
+- **Mail to `@jairojobs.com` goes to Resend's incoming-mail service** (MX on `@`, region
+  Tokyo), not to an ordinary inbox. Make sure replies to `hello@` reach someone who reads them.
 - **The site is live before specs 006 and 007** (owner's decision, 2026-11-27, while still in
   development). Its listings cannot be applied to yet; decide when to announce it.
 
