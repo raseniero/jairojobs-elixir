@@ -39,5 +39,8 @@ npm-debug.log
 # Local planning notes
 /scratchpad/
 
-# Personal Claude Code settings for this project
-/.claude/settings.local.json
+# Personal Claude Code files for this project (settings, data)
+/.claude/
+
+# Logs written by local Claude Code hooks
+/logs/
