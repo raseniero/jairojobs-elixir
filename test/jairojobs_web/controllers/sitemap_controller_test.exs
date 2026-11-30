@@ -79,7 +79,7 @@ defmodule JairojobsWeb.SitemapControllerTest do
   end
 
   test "a hidden region's list is left out; its Published listing is not",
-       %{conn: conn, owner: owner, admin: admin, davao: davao} do
+       %{conn: conn, owner: owner, admin: admin} do
     baguio = region_fixture(name: "Baguio")
     published(owner, admin, "Barista (full-time)", baguio)
     {:ok, hidden} = Regions.hide_region(admin, baguio)
